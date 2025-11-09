@@ -1,6 +1,6 @@
-# 💳 CreditSmart — Diseño de Interfaces Web (S20 - EA1)
+# CreditSmart — Diseño de Interfaces Web (S20 - EA1)
 
-**Estudiante:** Paula Menco  
+**Estudiante:** Jhon Jairo Rivera Menco  
 **Usuario GitHub:** [@jjrm23](https://github.com/jjrm23)  
 **Actividad:** S20 - EA1 — Diseño de Interfaces Web  
 **Programa:** Ingeniería Web I — Gestión de Solicitudes de Crédito  
