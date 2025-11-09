@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+  
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CreditSmart — Simulador</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">CreditSmart</a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="simulador.html" class="nav-link">Simulador</a>
+        <a href="solicitar.html" class="nav-link cta">Solicitar Crédito</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="simulator-intro">
+      <h1>Simulador de Créditos</h1>
+      <p class="lead">Busca y filtra productos. (En esta actividad los datos son estáticos — la búsqueda es visual.)</p>
+    </section>
+
+    <aside class="filters" aria-label="Filtros de búsqueda">
+      <form class="filter-form" onsubmit="return false;">
+        <label for="q">Buscar por producto</label>
+        <input id="q" name="q" type="search" placeholder="Ej: Vehículo, Vivienda">
+
+        <label for="range">Filtrar por rango de monto</label>
+        <select id="range" name="range">
+          <option value="any">Cualquiera</option>
+          <option value="0-5000000">Hasta $5.000.000</option>
+          <option value="5000001-20000000">$5.000.001 - $20.000.000</option>
+          <option value="20000001-100000000">Más de $20.000.000</option>
+        </select>
+
+        <div class="filter-actions">
+          <button type="button" class="btn">Aplicar</button>
+          <button type="reset" class="btn-outline">Limpiar</button>
+        </div>
+      </form>
+    </aside>
+
+    <section class="catalog">
+      <h2 class="section-title">Resultados</h2>
+
+      <div class="cards-grid">
+        <!-- Reutilizamos las mismas cards que en index (datos estáticos) -->
+        <!-- (puedes copiar/pegar las tarjetas del index.html) -->
+        <!-- Card ejemplo: Crédito Vehículo -->
+        <article class="card">
+          <div class="card-media" aria-hidden="true">
+            <svg width="56" height="56" viewBox="0 0 24 24" fill="none" class="icon">
+              <circle cx="12" cy="8" r="3" stroke="currentColor" stroke-width="1.5"/>
+              <rect x="3" y="13" width="18" height="6" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Crédito Vehículo</h3>
+            <p class="rate"><strong>Tasa:</strong> 9.8% anual</p>
+            <p class="amount"><strong>Monto:</strong> $5.000.000 — $50.000.000</p>
+            <p class="term"><strong>Plazo máximo:</strong> 72 meses</p>
+          </div>
+          <div class="card-actions">
+            <a href="#" class="btn">Ver detalles</a>
+            <a href="solicitar.html" class="btn-outline">Solicitar</a>
+          </div>
+        </article>
+
+        <!-- Añade las demás tarjetas como en index.html -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© CreditSmart — Simulador</p>
+    </div>
+  </footer>
+</body>
+</html>

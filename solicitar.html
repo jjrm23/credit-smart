@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+  
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CreditSmart — Solicitar Crédito</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">CreditSmart</a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="simulador.html" class="nav-link">Simulador</a>
+        <a href="solicitar.html" class="nav-link cta">Solicitar Crédito</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="form-section">
+      <h1>Solicitud de Crédito</h1>
+      <p class="lead">Completa el formulario. (No es necesario que funcione — solo diseño.)</p>
+
+      <form class="credit-form" action="#" method="post" onsubmit="return false;">
+        <fieldset>
+          <legend>Datos personales</legend>
+
+          <label for="nombre">Nombre completo</label>
+          <input id="nombre" name="nombre" type="text" required>
+
+          <label for="cedula">Cédula</label>
+          <input id="cedula" name="cedula" type="number" required>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+
+          <label for="telefono">Teléfono</label>
+          <input id="telefono" name="telefono" type="tel" placeholder="+57 3XX XXX XXXX">
+        </fieldset>
+
+        <fieldset>
+          <legend>Datos del crédito</legend>
+
+          <label for="tipo">Tipo de crédito</label>
+          <select id="tipo" name="tipo" required>
+            <option value="">-- Seleccione --</option>
+            <option>Crédito Libre Inversión</option>
+            <option>Crédito Vehículo</option>
+            <option>Crédito Vivienda</option>
+            <option>Crédito Educativo</option>
+            <option>Crédito Empresarial</option>
+          </select>
+
+          <label for="monto">Monto solicitado</label>
+          <input id="monto" name="monto" type="number" min="0" required>
+
+          <label for="plazo">Plazo en meses</label>
+          <select id="plazo" name="plazo" required>
+            <option value="">-- Seleccione --</option>
+            <option>12</option>
+            <option>24</option>
+            <option>36</option>
+            <option>48</option>
+            <option>60</option>
+          </select>
+
+          <label for="destino">Destino del crédito</label>
+          <textarea id="destino" name="destino" rows="4"></textarea>
+        </fieldset>
+
+        <fieldset>
+          <legend>Datos laborales</legend>
+
+          <label for="empresa">Empresa donde trabaja</label>
+          <input id="empresa" name="empresa" type="text">
+
+          <label for="cargo">Cargo</label>
+          <input id="cargo" name="cargo" type="text">
+
+          <label for="ingresos">Ingresos mensuales</label>
+          <input id="ingresos" name="ingresos" type="number" min="0">
+        </fieldset>
+
+        <div class="form-actions">
+          <button type="submit" class="btn">Enviar Solicitud</button>
+          <button type="reset" class="btn-outline">Limpiar Formulario</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© CreditSmart — Solicitud</p>
+    </div>
+  </footer>
+</body>
+</html>
